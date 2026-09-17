@@ -162,7 +162,7 @@ export class MenuComponent implements OnInit {
         label: 'Lista negra',
         icon: 'pi pi-user-minus',
         routerLink: ['lista-negra'],
-        visible: this.user_session?.user == 'dmales',
+        visible: this.user_permissions_signal()?.includes('VER_LISTA_NEGRA'),
         command: () => { this.clickHiddenToggle(true) },
       },
       {

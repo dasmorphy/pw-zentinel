@@ -109,6 +109,16 @@
 
     <div class="flex gap-2 w-full">
         <div class="det-avatar">
+            <i class="pi pi-car" style="color: #0056b3;"></i>
+        </div>
+        <div class="flex flex-column">
+            <label class="font-bold cab-label" htmlFor="shipping_guide">CÉDULA CONDUCTOR: </label>
+            <label class="det-label"  htmlFor="shipping_guide">{{logbookData?.dni_driver ?? 'N/A'}}</label>
+        </div>
+    </div>
+
+    <div class="flex gap-2 w-full">
+        <div class="det-avatar">
             <i class="pi pi-id-card" style="color: #0056b3;"></i>
         </div>
         <div class="flex flex-column">
