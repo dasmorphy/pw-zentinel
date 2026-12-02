@@ -17,10 +17,7 @@ import { TableLeadComponent } from './pages/tables/leads/lead-table.component';
 import { TableEmployeeInternComponent } from './pages/tables/table-employee-intern/table-employee-intern.component';
 import { BlacklistComponent } from './pages/tables/blacklist/blacklist.component';
 import { PurchaseOrderComponent } from './pages/tables/purchase-order/purchase-order.component';
-import { ProjectTechnicalComponent } from './pages/tables/project-technical/project-technical.component';
-import { AuditingTechnicalComponent } from './pages/tables/auditing-technical/auditing-technical.component';
 import { NotificationsComponent } from './pages/notifications/notifications.component';
-import { NewAuditingComponent } from './pages/forms/new-auditing/new-auditing.component';
 
 export const routes: Routes = [
     {
@@ -82,11 +79,6 @@ export const routes: Routes = [
                 canActivate: [AuthGuard]
             },
             {
-                path: "proyectos-tecnicos",
-                loadComponent: () => ProjectTechnicalComponent,
-                canActivate: [AuthGuard]
-            },
-            {
                 path: "reporte-salida",
                 loadComponent: () => LogbookOutComponent,
                 canActivate: [AuthGuard]
@@ -109,16 +101,6 @@ export const routes: Routes = [
             {
                 path: "nuevo-ingreso",
                 loadComponent: () => NewEntryFormComponent,
-                canActivate: [AuthGuard]
-            },
-            {
-                path: "fiscalizaciones",
-                loadComponent: () => AuditingTechnicalComponent,
-                canActivate: [AuthGuard]
-            },
-            {
-                path: "nueva-fiscalizacion",
-                loadComponent: () => NewAuditingComponent,
                 canActivate: [AuthGuard]
             },
             {

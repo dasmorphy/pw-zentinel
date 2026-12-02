@@ -89,7 +89,7 @@ export class NotificationService {
    * Debe responder un arreglo de NotificationItem (directo o dentro de { data: [] }).
    */
   getNotifications(filter?: any): Observable<any> {
-    let params = new HttpParams();
+    let params = new HttpParams().set('project_id', '1');
     let headers = new HttpHeaders();
 
     if (filter?.user_id) {

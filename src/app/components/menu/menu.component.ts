@@ -131,34 +131,6 @@ export class MenuComponent implements OnInit {
         command: () => { this.clickHiddenToggle(true); console.log (this.user_session)},
       },
       {
-        label: 'Técnicos',
-        icon: 'pi pi-folder-open',
-        visible: this.user_permissions_signal()?.includes('VER_PROYECTOS'),
-        items: [
-          {
-            label: 'Proyectos técnicos',
-            icon: 'pi pi-list-check',
-            visible: this.user_permissions_signal()?.includes('VER_PROYECTOS'),
-            routerLink: ['proyectos-tecnicos'],
-            command: () => { this.clickHiddenToggle() }
-          },
-          {
-            label: 'Fiscalización',
-            icon: 'pi pi-list-check',
-            visible: this.user_permissions_signal()?.includes('VER_FISCALIZACION'),
-            routerLink: ['fiscalizaciones'],
-            command: () => { this.clickHiddenToggle() }
-          },
-          {
-            label: 'Nueva fiscalización',
-            icon: 'pi pi-file-check',
-            visible: this.user_permissions_signal()?.includes('NUEVA_FISCALIZACION'),
-            routerLink: ['nueva-fiscalizacion'],
-            command: () => { this.clickHiddenToggle() }
-          }
-        ]
-      },
-      {
         label: 'Lista negra',
         icon: 'pi pi-user-minus',
         routerLink: ['lista-negra'],
